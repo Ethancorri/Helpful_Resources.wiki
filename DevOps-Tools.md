@@ -1,2 +1,2 @@
-DevOps Tools
-- GitHub Actions
+# DevOps Tools
+* GitHub Actions
